@@ -1,0 +1,104 @@
+[
+  {
+    "claim": "Curobo is a premium at-home pet grooming service in Mumbai for dogs and cats",
+    "source": "https://curobo.in/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Address: Lodha New Cuff Parade, Wadala, Near Wadala TT, Mumbai, Maharashtra 400037, India",
+    "source": "https://curobo.in/contact-us/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Phone numbers: +91 98196-99605 and +91 77100-36826",
+    "source": "https://curobo.in/contact-us/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "WhatsApp booking link uses +91 98196-99605 (wa.me/919819699605)",
+    "source": "https://curobo.in/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Email: hello@curobo.in",
+    "source": "https://curobo.in/contact-us/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Footer hours: Monday to Friday, 9:00 AM to 5:00 PM",
+    "source": "https://curobo.in/contact-us/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Website also advertises 'Weekly Availablity 7 Days', which conflicts with the footer hours and must be flagged",
+    "source": "https://curobo.in/reviews/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Services: at-home dog grooming and cat grooming, bath and spa, nail care, tick and flea care, haircut and styling, coat and de-shedding care, dental and hygiene care",
+    "source": "https://curobo.in/services/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Packages: Essential Care, Crafted Shape and Comfort Groom, each with a published inclusion list",
+    "source": "https://curobo.in/packages/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "No grooming price, package rate or add-on charge is published on any reviewed page",
+    "source": "https://curobo.in/packages/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Booking runs through website enquiry forms, the dog and cat grooming booking forms, phone and the WhatsApp booking link, with the team confirming the slot afterwards",
+    "source": "https://curobo.in/dog-grooming-at-home/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Products are described as vet-approved and clinically verified, with breed, coat and colour-specific toolkits; no brands are named",
+    "source": "https://curobo.in/about-us/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Groomers are described as certified and trained with 3+ years of experience, with video and ID-based verification",
+    "source": "https://curobo.in/about-us/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Marketing stats: 1495+ happy pets groomed, 98% returning pet parents, 5-star rated on Google, 7-day weekly availability",
+    "source": "https://curobo.in/reviews/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "At-home service is described as available in Mumbai, without a published list of covered localities",
+    "source": "https://curobo.in/contact-us/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "Service includes a pre-groom health and coat assessment, cage-free handling and consent-based grooming that stops when the pet is uncomfortable",
+    "source": "https://curobo.in/dog-grooming-at-home/",
+    "status": "verified",
+    "safe_to_state": true
+  },
+  {
+    "claim": "No terms, privacy, refund, cancellation or rescheduling policy page is published on the website",
+    "source": "https://curobo.in/wp-sitemap-posts-page-1.xml",
+    "status": "verified",
+    "safe_to_state": false
+  }
+]

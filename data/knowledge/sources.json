@@ -1,0 +1,62 @@
+[
+  {
+    "source": "https://curobo.in/",
+    "type": "official_website",
+    "notes": "Homepage reviewed: hero, The Curobo Standard, signature dog and cat services, package summary, how it works, review stats, FAQ headings, footer contact details and hours.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/about-us/",
+    "type": "official_website",
+    "notes": "About page reviewed: Our Story, Our Commitments, certified and verified groomers, special-need pet care, Sparkle-Clean guarantee, how it works and gallery.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/services/",
+    "type": "official_website",
+    "notes": "Services page reviewed: dog and cat signature services, full package contents for Essential Care, Crafted Shape and Comfort Groom, and FAQ headings.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/packages/",
+    "type": "official_website",
+    "notes": "Packages page reviewed: all three package names and inclusion lists. No price, rate or amount appears on the page.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/dog-grooming-at-home/",
+    "type": "official_website",
+    "notes": "Dog grooming page reviewed: service promise, what's included, package guidance, booking form fields, optional add-ons, FAQs and contact numbers.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/cat-grooming-at-home/",
+    "type": "official_website",
+    "notes": "Cat grooming page reviewed: cat-specific service promise, what's included, package guidance, booking form fields, optional add-ons and FAQs.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/contact-us/",
+    "type": "official_website",
+    "notes": "Contact Us page reviewed: address, email, two phone numbers, enquiry form and footer hours.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/reviews/",
+    "type": "official_website",
+    "notes": "Reviews page reviewed: star-rating stat blocks, Google review texts, gallery, footer contact details and hours.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/wp-sitemap.xml",
+    "type": "official_website",
+    "notes": "Sitemap index reviewed to confirm the full set of published pages; no terms, privacy, refund or cancellation page is published.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://curobo.in/wp-sitemap-posts-page-1.xml",
+    "type": "official_website",
+    "notes": "Page sitemap reviewed: sample-page, home, about-us, contact-us, services, reviews, dog-grooming-at-home, cat-grooming-at-home, packages and thank-you pages only.",
+    "fetched": "2026-12-13"
+  }
+]

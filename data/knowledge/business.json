@@ -1,0 +1,218 @@
+{
+  "name": "Curobo",
+  "website": "https://curobo.in",
+  "website_status": "Official website reviewed for this demo build. Service descriptions, package contents, contact details and working hours are website listings only. Live appointment availability, final prices and booking confirmations must be confirmed directly with Curobo.",
+  "facts": [
+    {
+      "key": "identity",
+      "value": "Curobo is a premium at-home pet grooming service in Mumbai offering dog grooming and cat grooming at home, with pet-personality based grooming, certified groomers, vet-approved products and cage-free sessions.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage hero, 'The Curobo Standard' section and Services page introduction.",
+      "source_url": "https://curobo.in/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "The business describes itself this way; confirm current services directly with Curobo."
+    },
+    {
+      "key": "about",
+      "value": "The About page says Curobo began with the founder rescuing and adopting dogs, a rabbit, pigeons and a cat in Mumbai, and that grooming for a senior Labrador, a dog recovering from parvo and an anxious rescued dog was hard to find. That experience shaped its approach: no one-size-fits-all grooming, with care adapted to each pet's personality, history, comfort and needs.",
+      "confidence": "verified_on_official_website",
+      "note": "About page 'Our Story' section.",
+      "source_url": "https://curobo.in/about-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "These are the business's own descriptions, not independently verified claims."
+    },
+    {
+      "key": "location",
+      "value": "Curobo, Lodha New Cuff Parade, Wadala, Near Wadala TT, Mumbai, Maharashtra 400037, India.",
+      "confidence": "verified_on_official_website",
+      "note": "Address shown on the Contact Us page and in the site footer.",
+      "source_url": "https://curobo.in/contact-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Grooming is delivered at the customer's home; this is the business address shown on the website."
+    },
+    {
+      "key": "service_area",
+      "value": "The website describes at-home dog and cat grooming in Mumbai and asks customers to check availability in their area. It does not publish a detailed list of covered localities.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage hero, Contact Us page introduction and the dog and cat grooming pages.",
+      "source_url": "https://curobo.in/contact-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot confirm whether a specific Mumbai address is covered."
+    },
+    {
+      "key": "phone",
+      "value": "+91 98196-99605",
+      "confidence": "verified_on_official_website",
+      "note": "Phone number shown in the site footer and on the Contact Us page, and used for the Call Us buttons and WhatsApp link.",
+      "source_url": "https://curobo.in/contact-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot place calls."
+    },
+    {
+      "key": "phone_alt",
+      "value": "+91 77100-36826",
+      "confidence": "verified_on_official_website",
+      "note": "Second phone number shown in the site footer and on the Contact Us page.",
+      "source_url": "https://curobo.in/contact-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot place calls."
+    },
+    {
+      "key": "whatsapp",
+      "value": "+91 98196-99605 (wa.me/919819699605)",
+      "confidence": "verified_on_official_website",
+      "note": "'Book Appointment' and 'WhatsApp us' links point to wa.me/919819699605 with a prefilled grooming message.",
+      "source_url": "https://curobo.in/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype is not connected to WhatsApp and cannot send messages."
+    },
+    {
+      "key": "email",
+      "value": "hello@curobo.in",
+      "confidence": "verified_on_official_website",
+      "note": "Email address shown in the site footer and on the Contact Us page.",
+      "source_url": "https://curobo.in/contact-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot send email."
+    },
+    {
+      "key": "hours",
+      "value": "The website footer lists hours of Monday to Friday, 9:00 AM to 5:00 PM, while the homepage and Reviews page advertise 'Weekly Availability: 7 Days'. The two statements do not match.",
+      "confidence": "verified_on_official_website",
+      "note": "Hours line in the site footer plus the 'Weekly Availablity 7 Days' stat block on the homepage and Reviews page.",
+      "source_url": "https://curobo.in/contact-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Because the site gives two different answers, confirm the actual timing with Curobo."
+    },
+    {
+      "key": "services",
+      "value": "At-home dog grooming and cat grooming, covering pre-groom health and coat assessment, brushing and de-shedding, bath and conditioning, anti-skid bathing setup, temperature-controlled blow dry, nail cutting and trimming, ear and eye care, dental cleaning, hygiene trimming, haircut and styling, paw care, tick and flea care, and calming massage in the Comfort Groom package.",
+      "confidence": "verified_on_official_website",
+      "note": "Signature Services, What's Included and package sections on the homepage, Services page, Dog Grooming and Cat Grooming pages.",
+      "source_url": "https://curobo.in/services/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Exact inclusions, appointment availability and current pricing must be confirmed directly with Curobo."
+    },
+    {
+      "key": "packages",
+      "value": "Three grooming packages are listed: Essential Care for routine maintenance and comfort grooming, Crafted Shape for periodic haircut and styling, and Comfort Groom, described as the most comprehensive option with a calming massage, advanced coat conditioning and premium paw care.",
+      "confidence": "verified_on_official_website",
+      "note": "Packages section on the homepage, Services page and Packages page, and the package cards on the dog and cat grooming pages.",
+      "source_url": "https://curobo.in/packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Package contents differ by pet and coat; Curobo confirms the right package for a pet."
+    },
+    {
+      "key": "booking",
+      "value": "Appointments are requested through the enquiry forms on the website, including the separate dog grooming and cat grooming booking forms, by phone on +91 98196-99605 or +91 77100-36826, or through the WhatsApp booking link. The site says the team then calls or WhatsApps to confirm the slot.",
+      "confidence": "verified_on_official_website",
+      "note": "Booking forms on the dog and cat grooming pages, Contact Us form, and Book Appointment / WhatsApp links.",
+      "source_url": "https://curobo.in/dog-grooming-at-home/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot submit a request, hold a slot or confirm an appointment."
+    },
+    {
+      "key": "pricing",
+      "value": "The reviewed pages do not publish any grooming prices. The site says pricing is transparent, but no rates, package prices or add-on charges appear on the homepage, Services, Packages, dog grooming, cat grooming, Reviews or Contact Us pages.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage, Services, Packages, Dog Grooming, Cat Grooming, Reviews and Contact Us pages checked for rates.",
+      "source_url": "https://curobo.in/packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Curobo quotes current prices on enquiry; this prototype cannot quote or confirm a price."
+    },
+    {
+      "key": "products",
+      "value": "The website says grooming products are vet-approved and clinically verified, and that breed, coat and colour-specific toolkits are used. It does not name product brands.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage 'The Curobo Standard' list and About page 'Our Commitments' section.",
+      "source_url": "https://curobo.in/about-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "These are the business's own descriptions; no product brands are published."
+    },
+    {
+      "key": "groomers",
+      "value": "The website says its groomers are certified and trained, with 3+ years of hands-on experience, and that every groomer undergoes video and ID-based verification before joining the Curobo network.",
+      "confidence": "verified_on_official_website",
+      "note": "About page 'Our Commitments' section and the dog and cat grooming page feature cards.",
+      "source_url": "https://curobo.in/about-us/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot verify an individual groomer's credentials or assign a named groomer."
+    },
+    {
+      "key": "coverage_stats",
+      "value": "The website advertises 1495+ happy pets groomed, 98% returning pet parents, a 5-star Google rating and 7-day weekly availability.",
+      "confidence": "verified_on_official_website",
+      "note": "'Happy Pets Groomed', 'Returning Pet Parents', '5-Star Rated on Google' and 'Weekly Availablity' stat blocks on the homepage and Reviews page.",
+      "source_url": "https://curobo.in/reviews/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "These are marketing claims published by the business, not independently audited figures."
+    }
+  ],
+  "packages": [
+    {
+      "label": "Curobo Essential Care",
+      "includes": "Pre-groom health and coat assessment, brushing and de-shedding, bath and conditioning with vet-approved products, anti-skid bathing setup, temperature-controlled blow dry, nail cutting and trimming, eye and ear care, light coat and sanitary trim, dental cleaning, and a light pet perfume finish",
+      "where": "Website packages listing and homepage",
+      "price": "No price published on the website",
+      "confidence": "verified_on_official_website",
+      "note": "Described as the package for regular maintenance and comfort grooming.",
+      "source_url": "https://curobo.in/packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Inclusions and suitability must be confirmed with Curobo; no price is published."
+    },
+    {
+      "label": "Curobo Crafted Shape",
+      "includes": "Pre-groom health and coat assessment, brushing and de-shedding, full body haircut or styling as per the lookbook, precision scissor finishing, nail cutting and trimming, eye and ear care, light coat and sanitary trim, dental cleaning, paw shaping, a styling discussion with the pet parent, and a light pet perfume finish",
+      "where": "Website packages listing and homepage",
+      "price": "No price published on the website",
+      "confidence": "verified_on_official_website",
+      "note": "Described as the package for periodic haircuts and styling.",
+      "source_url": "https://curobo.in/packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Inclusions and suitability must be confirmed with Curobo; no price is published."
+    },
+    {
+      "label": "Curobo Comfort Groom",
+      "includes": "Everything in the other packages plus a calming massage, post-bathing coat conditioning cream, advanced paw care with balms and trimming, dental cleaning with mouth freshener, full body haircut or styling, precision scissor finishing, paw shaping, a styling discussion, and a light pet perfume finish",
+      "where": "Website packages listing and homepage",
+      "price": "No price published on the website",
+      "confidence": "verified_on_official_website",
+      "note": "Described as the most loved, complete grooming experience.",
+      "source_url": "https://curobo.in/packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Inclusions and suitability must be confirmed with Curobo; no price is published."
+    }
+  ],
+  "promotions": [],
+  "unknown_topics": [
+    "grooming prices, package rates, add-on charges and any discount, offer or promotion",
+    "live appointment availability, open slots, groomer schedules and waiting times",
+    "confirmed bookings, slot reservations and payment status",
+    "payment methods, deposits, refunds, cancellation and rescheduling policy, and no-show terms",
+    "medical, skin, parasite or vaccination advice, diagnosis or treatment for a pet",
+    "individual groomer names, personal credentials, background-check results and assignment",
+    "product brand names, ingredient lists and allergen contents",
+    "insurance, liability and compensation terms",
+    "coverage of specific Mumbai buildings, localities or societies",
+    "human handoff, callbacks and message forwarding"
+  ]
+}
