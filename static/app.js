@@ -226,9 +226,9 @@
 
   function greetingText() {
     if (providerState.mode === "mock" || providerState.status === "mock") {
-      return "Namaste! I'm the demonstration assistant for Curobo. This server is running in mock mode, so replies are fixed examples rather than AI answers. Once the Groq key is configured, I can hold a natural conversation about at-home dog and cat grooming, the Essential Care, Crafted Shape and Comfort Groom packages, and appointment questions.";
+      return "Hello! I'm the demonstration assistant for Curobo. This server is running in mock mode, so replies are fixed examples rather than AI answers. Once the Groq key is configured, I can hold a natural conversation about at-home dog and cat grooming, the Essential Care, Crafted Shape and Comfort Groom packages, and appointment questions.";
     }
-    return "Namaste! I'm the AI assistant for Curobo. I can help with at-home dog and cat grooming, grooming packages and appointment questions; this is a prototype demonstration, so live prices, appointment slots, bookings and payments are not connected or confirmed here.";
+    return "Hello! I'm the AI assistant for Curobo. I can help with at-home dog and cat grooming, grooming packages and appointment questions; this is a prototype demonstration, so live prices, appointment slots, bookings and payments are not connected or confirmed here.";
   }
 
   async function loadProviderStatus() {

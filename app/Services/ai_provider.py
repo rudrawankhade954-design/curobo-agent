@@ -165,7 +165,7 @@ class MockAIProvider(AIProvider):
 
         if intent == "greeting":
             return self._with_noted(
-                "Namaste! I'm the AI assistant for Curobo. I can help with at-home "
+                "Hello! I'm the AI assistant for Curobo. I can help with at-home "
                 "dog and cat grooming, the Essential Care, Crafted Shape and Comfort "
                 "Groom packages, and appointment questions. Mock mode; WhatsApp is "
                 "disconnected and no customer data is written to disk. What does "
@@ -1132,7 +1132,7 @@ class GroqAIProvider(AIProvider):
             "Do not give a full grooming checklist or long list of every inclusion",
             "unless the customer explicitly asks for one. Avoid headings, tables and",
             "long bullet lists in ordinary chat.",
-            "Respond naturally to simple greetings such as 'Hi' or 'Namaste' without",
+            "Respond naturally to simple greetings such as 'Hi' without",
             "a long introduction or a list of every service.",
             "Present Curobo as a potential provider for the grooming service or",
             "package the customer is asking about.",
